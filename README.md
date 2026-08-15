@@ -1,3 +1,5 @@
+
+
 # GraphPlotter
 Graph plotter debug module for UE4
 
@@ -32,7 +34,7 @@ Quick Start
 - Add _GraphPlotter_ module to your game module `.build.cs` file
 - In a class that you want to debug, create class fields for `FGp_Graph` and `FGp_GraphPlotter`
 - In class constructor initialize `FGp_Graph` instance
-- In your debug method, eg. `AActor::DisplayDebug()` call `<graph_instance>::AddDataPoint(float)` and `<graphplotter_instance>::Plot(UCanvas, FGp_Graph)`
+- In your debug method, eg. `AActor::DisplayDebug()` call `<graph_instance>::AddDataPoint(float)` and `<graphplotter_instance>::Plot(UCanvas, const FGp_Graph&)`
 to plot debug data to the screen.
 
 Check [Blog Post](https://bartlomiejwolk.wordpress.com/2017/06/29/ue4-graphplotter-module/) to see how _GraphPlotter_ can be added to _Unreal Tournament_.
